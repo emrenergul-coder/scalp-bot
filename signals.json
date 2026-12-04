@@ -1790,5 +1790,53 @@
   "entry": 0.2713,
   "score": 4,
   "risk": 10.0
+ },
+ {
+  "t": 1796425199999,
+  "symbol": "BTC",
+  "dir": -1,
+  "entry": 46018.56,
+  "score": 4,
+  "risk": 10.0
+ },
+ {
+  "t": 1796425199999,
+  "symbol": "XRP",
+  "dir": -1,
+  "entry": 0.7276,
+  "score": 4,
+  "risk": 10.0
+ },
+ {
+  "t": 1796425199999,
+  "symbol": "SOL",
+  "dir": -1,
+  "entry": 56.54,
+  "score": 4,
+  "risk": 10.0
+ },
+ {
+  "t": 1796425199999,
+  "symbol": "AVAX",
+  "dir": -1,
+  "entry": 5.409,
+  "score": 4,
+  "risk": 10.0
+ },
+ {
+  "t": 1796425199999,
+  "symbol": "DOGE",
+  "dir": -1,
+  "entry": 0.04741,
+  "score": 4,
+  "risk": 10.0
+ },
+ {
+  "t": 1796425199999,
+  "symbol": "LINK",
+  "dir": -1,
+  "entry": 7.463,
+  "score": 4,
+  "risk": 10.0
  }
 ]
