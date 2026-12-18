@@ -1390,5 +1390,69 @@
   "entry": 64.66,
   "score": 1,
   "risk": 10.0
+ },
+ {
+  "t": 1797631199999,
+  "symbol": "LTC",
+  "dir": 1,
+  "entry": 42.18,
+  "score": 2,
+  "risk": 10.0
+ },
+ {
+  "t": 1797631199999,
+  "symbol": "ETH",
+  "dir": 1,
+  "entry": 1528.19,
+  "score": 1,
+  "risk": 10.0
+ },
+ {
+  "t": 1797631199999,
+  "symbol": "AVAX",
+  "dir": 1,
+  "entry": 6.076,
+  "score": 1,
+  "risk": 10.0
+ },
+ {
+  "t": 1797631199999,
+  "symbol": "HYPE",
+  "dir": 1,
+  "entry": 66.24,
+  "score": 1,
+  "risk": 10.0
+ },
+ {
+  "t": 1797631199999,
+  "symbol": "DOGE",
+  "dir": 1,
+  "entry": 0.04813,
+  "score": 1,
+  "risk": 10.0
+ },
+ {
+  "t": 1797631199999,
+  "symbol": "ADA",
+  "dir": 1,
+  "entry": 0.1315,
+  "score": 1,
+  "risk": 10.0
+ },
+ {
+  "t": 1797631199999,
+  "symbol": "SUI",
+  "dir": 1,
+  "entry": 0.5929,
+  "score": 1,
+  "risk": 10.0
+ },
+ {
+  "t": 1797631199999,
+  "symbol": "ARB",
+  "dir": 1,
+  "entry": 0.1104,
+  "score": 1,
+  "risk": 10.0
  }
 ]
