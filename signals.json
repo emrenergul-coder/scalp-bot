@@ -1,29 +1,5 @@
 [
  {
-  "t": 1795489199999,
-  "symbol": "BTC",
-  "dir": -1,
-  "entry": 60074.9,
-  "score": 3,
-  "risk": 10.0
- },
- {
-  "t": 1795489199999,
-  "symbol": "BNB",
-  "dir": -1,
-  "entry": 549.74,
-  "score": 3,
-  "risk": 10.0
- },
- {
-  "t": 1795489199999,
-  "symbol": "HYPE",
-  "dir": -1,
-  "entry": 62.9,
-  "score": 2,
-  "risk": 10.0
- },
- {
   "t": 1795553999999,
   "symbol": "HYPE",
   "dir": -1,
@@ -1132,6 +1108,62 @@
   "symbol": "LINK",
   "dir": 1,
   "entry": 7.769,
+  "score": 1,
+  "risk": 10.0
+ },
+ {
+  "t": 1798102799999,
+  "symbol": "ETH",
+  "dir": 1,
+  "entry": 1567.52,
+  "score": 2,
+  "risk": 10.0
+ },
+ {
+  "t": 1798102799999,
+  "symbol": "HYPE",
+  "dir": 1,
+  "entry": 69.74,
+  "score": 2,
+  "risk": 10.0
+ },
+ {
+  "t": 1798102799999,
+  "symbol": "DOGE",
+  "dir": 1,
+  "entry": 0.05047,
+  "score": 2,
+  "risk": 10.0
+ },
+ {
+  "t": 1798102799999,
+  "symbol": "ARB",
+  "dir": 1,
+  "entry": 0.1124,
+  "score": 2,
+  "risk": 10.0
+ },
+ {
+  "t": 1798102799999,
+  "symbol": "OP",
+  "dir": 1,
+  "entry": 0.0656,
+  "score": 2,
+  "risk": 10.0
+ },
+ {
+  "t": 1798102799999,
+  "symbol": "UNI",
+  "dir": 1,
+  "entry": 4.537,
+  "score": 2,
+  "risk": 10.0
+ },
+ {
+  "t": 1798102799999,
+  "symbol": "BTC",
+  "dir": 1,
+  "entry": 48089.55,
   "score": 1,
   "risk": 10.0
  }
