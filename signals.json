@@ -1,45 +1,5 @@
 [
  {
-  "t": 1795474799999,
-  "symbol": "APT",
-  "dir": -1,
-  "entry": 0.3769,
-  "score": 4,
-  "risk": 10.0
- },
- {
-  "t": 1795474799999,
-  "symbol": "ETH",
-  "dir": -1,
-  "entry": 1712.49,
-  "score": 3,
-  "risk": 10.0
- },
- {
-  "t": 1795474799999,
-  "symbol": "NEAR",
-  "dir": -1,
-  "entry": 2.955,
-  "score": 3,
-  "risk": 10.0
- },
- {
-  "t": 1795474799999,
-  "symbol": "ARB",
-  "dir": -1,
-  "entry": 0.1108,
-  "score": 3,
-  "risk": 10.0
- },
- {
-  "t": 1795485599999,
-  "symbol": "ATOM",
-  "dir": 1,
-  "entry": 1.301,
-  "score": 1,
-  "risk": 10.0
- },
- {
   "t": 1795489199999,
   "symbol": "BTC",
   "dir": -1,
@@ -1164,6 +1124,14 @@
   "symbol": "BNB",
   "dir": 1,
   "entry": 455.2,
+  "score": 1,
+  "risk": 10.0
+ },
+ {
+  "t": 1798077599999,
+  "symbol": "LINK",
+  "dir": 1,
+  "entry": 7.769,
   "score": 1,
   "risk": 10.0
  }
