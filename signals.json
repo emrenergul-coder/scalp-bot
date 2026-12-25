@@ -1,29 +1,5 @@
 [
  {
-  "t": 1795575599999,
-  "symbol": "ADA",
-  "dir": -1,
-  "entry": 0.1423,
-  "score": 4,
-  "risk": 10.0
- },
- {
-  "t": 1795575599999,
-  "symbol": "OP",
-  "dir": -1,
-  "entry": 0.0677,
-  "score": 3,
-  "risk": 10.0
- },
- {
-  "t": 1795593599999,
-  "symbol": "DOGE",
-  "dir": -1,
-  "entry": 0.05429,
-  "score": 4,
-  "risk": 10.0
- },
- {
   "t": 1795676399999,
   "symbol": "OP",
   "dir": -1,
@@ -1116,6 +1092,54 @@
   "symbol": "BTC",
   "dir": 1,
   "entry": 48089.55,
+  "score": 1,
+  "risk": 10.0
+ },
+ {
+  "t": 1798189199999,
+  "symbol": "ETH",
+  "dir": 1,
+  "entry": 1593.37,
+  "score": 2,
+  "risk": 10.0
+ },
+ {
+  "t": 1798189199999,
+  "symbol": "LINK",
+  "dir": 1,
+  "entry": 7.993,
+  "score": 2,
+  "risk": 10.0
+ },
+ {
+  "t": 1798189199999,
+  "symbol": "BNB",
+  "dir": 1,
+  "entry": 470.5,
+  "score": 2,
+  "risk": 10.0
+ },
+ {
+  "t": 1798189199999,
+  "symbol": "ADA",
+  "dir": 1,
+  "entry": 0.1332,
+  "score": 2,
+  "risk": 10.0
+ },
+ {
+  "t": 1798189199999,
+  "symbol": "ARB",
+  "dir": 1,
+  "entry": 0.1097,
+  "score": 2,
+  "risk": 10.0
+ },
+ {
+  "t": 1798189199999,
+  "symbol": "SUI",
+  "dir": 1,
+  "entry": 0.5953,
   "score": 1,
   "risk": 10.0
  }
