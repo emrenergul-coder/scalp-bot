@@ -1,29 +1,5 @@
 [
  {
-  "t": 1796072399999,
-  "symbol": "TRX",
-  "dir": -1,
-  "entry": 0.2951,
-  "score": 4,
-  "risk": 10.0
- },
- {
-  "t": 1796079599999,
-  "symbol": "HYPE",
-  "dir": 1,
-  "entry": 66.59,
-  "score": 1,
-  "risk": 10.0
- },
- {
-  "t": 1796079599999,
-  "symbol": "DOGE",
-  "dir": 1,
-  "entry": 0.05897,
-  "score": 1,
-  "risk": 10.0
- },
- {
   "t": 1796093999999,
   "symbol": "NEAR",
   "dir": 1,
@@ -956,6 +932,22 @@
   "symbol": "NEAR",
   "dir": 1,
   "entry": 2.422,
+  "score": 2,
+  "risk": 10.0
+ },
+ {
+  "t": 1798675199999,
+  "symbol": "BTC",
+  "dir": 1,
+  "entry": 49999.98,
+  "score": 2,
+  "risk": 10.0
+ },
+ {
+  "t": 1798675199999,
+  "symbol": "OP",
+  "dir": 1,
+  "entry": 0.0665,
   "score": 2,
   "risk": 10.0
  }
