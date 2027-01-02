@@ -1,69 +1,5 @@
 [
  {
-  "t": 1796248799999,
-  "symbol": "BTC",
-  "dir": -1,
-  "entry": 59171.35,
-  "score": 4,
-  "risk": 10.0
- },
- {
-  "t": 1796248799999,
-  "symbol": "LTC",
-  "dir": -1,
-  "entry": 41.87,
-  "score": 4,
-  "risk": 10.0
- },
- {
-  "t": 1796255999999,
-  "symbol": "ETH",
-  "dir": -1,
-  "entry": 1647.16,
-  "score": 4,
-  "risk": 10.0
- },
- {
-  "t": 1796255999999,
-  "symbol": "XRP",
-  "dir": -1,
-  "entry": 0.9273,
-  "score": 4,
-  "risk": 10.0
- },
- {
-  "t": 1796255999999,
-  "symbol": "SOL",
-  "dir": -1,
-  "entry": 70.55,
-  "score": 4,
-  "risk": 10.0
- },
- {
-  "t": 1796255999999,
-  "symbol": "AVAX",
-  "dir": -1,
-  "entry": 6.377,
-  "score": 4,
-  "risk": 10.0
- },
- {
-  "t": 1796255999999,
-  "symbol": "LINK",
-  "dir": -1,
-  "entry": 8.851,
-  "score": 4,
-  "risk": 10.0
- },
- {
-  "t": 1796255999999,
-  "symbol": "ADA",
-  "dir": -1,
-  "entry": 0.1438,
-  "score": 4,
-  "risk": 10.0
- },
- {
   "t": 1796360399999,
   "symbol": "DOT",
   "dir": -1,
@@ -948,6 +884,70 @@
   "symbol": "ARB",
   "dir": -1,
   "entry": 0.0944,
+  "score": 4,
+  "risk": 10.0
+ },
+ {
+  "t": 1798851599999,
+  "symbol": "BTC",
+  "dir": -1,
+  "entry": 46827.94,
+  "score": 4,
+  "risk": 10.0
+ },
+ {
+  "t": 1798851599999,
+  "symbol": "XRP",
+  "dir": -1,
+  "entry": 0.7184,
+  "score": 4,
+  "risk": 10.0
+ },
+ {
+  "t": 1798851599999,
+  "symbol": "AVAX",
+  "dir": -1,
+  "entry": 5.327,
+  "score": 4,
+  "risk": 10.0
+ },
+ {
+  "t": 1798851599999,
+  "symbol": "LINK",
+  "dir": -1,
+  "entry": 7.117,
+  "score": 4,
+  "risk": 10.0
+ },
+ {
+  "t": 1798851599999,
+  "symbol": "BNB",
+  "dir": -1,
+  "entry": 445.0,
+  "score": 4,
+  "risk": 10.0
+ },
+ {
+  "t": 1798851599999,
+  "symbol": "SUI",
+  "dir": -1,
+  "entry": 0.5279,
+  "score": 4,
+  "risk": 10.0
+ },
+ {
+  "t": 1798851599999,
+  "symbol": "LTC",
+  "dir": -1,
+  "entry": 38.62,
+  "score": 4,
+  "risk": 10.0
+ },
+ {
+  "t": 1798851599999,
+  "symbol": "DOT",
+  "dir": -1,
+  "entry": 0.504,
   "score": 4,
   "risk": 10.0
  }
